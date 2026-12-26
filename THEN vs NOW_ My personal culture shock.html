@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>THEN vs NOW: My personal culture shock</title>
+<style>
+:root{--bg:#f6f1e7;--card:#fffdf8;--ink:#2b2a33;--mute:#6d6a75;--acc:#7a1f3d;--acc2:#2f6f73;--line:#ddd3c0;--ok:#2e7d4f;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1b1a21;--card:#24232c;--ink:#ece8f0;--mute:#a29eac;--acc:#e08aa5;--acc2:#6fc1c5;--line:#3a3846;--ok:#6fcf97}}
+:root[data-theme="dark"]{--bg:#1b1a21;--card:#24232c;--ink:#ece8f0;--mute:#a29eac;--acc:#e08aa5;--acc2:#6fc1c5;--line:#3a3846;--ok:#6fcf97}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Georgia,"Times New Roman",serif}
+main{max-width:820px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:2rem;margin:.2em 0;color:var(--acc);line-height:1.15}
+h2{font-size:1.35rem;margin:0 0 .5em;color:var(--acc)}
+.sub{color:var(--mute);font-style:italic}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin:18px 0}
+.note{background:color-mix(in srgb,var(--acc2) 12%,transparent);border-left:4px solid var(--acc2);padding:10px 14px;border-radius:6px;margin:12px 0;font-size:.95rem}
+.note b{color:var(--acc2)}
+input[type=text],textarea{width:100%;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:8px 10px}
+textarea{min-height:90px;resize:vertical}
+input:focus,textarea:focus{outline:2px solid var(--acc2);border-color:transparent}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.head{font-weight:bold;text-align:center;color:var(--card);background:var(--acc);border-radius:8px;padding:6px}
+.head.b{background:var(--acc2)}
+.cell label{display:block;font-size:.85rem;color:var(--mute);margin-bottom:2px}
+.fixed{background:var(--bg);border:1px dashed var(--line);border-radius:8px;padding:8px 10px;font-size:.95rem}
+.q{margin:14px 0 4px;font-weight:bold}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{border:1px solid var(--line);border-radius:99px;padding:2px 10px;font-size:.85rem;color:var(--mute)}
+.chip.on{background:var(--ok);color:#fff;border-color:var(--ok)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.tabs label{border:2px solid var(--line);border-radius:10px;padding:8px 12px;cursor:pointer;flex:1;min-width:150px}
+.tabs input{margin-right:6px}
+.tabs label:has(input:checked){border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent)}
+.opt{display:none}.opt.show{display:block}
+.slide{border-left:4px solid var(--acc);padding-left:10px;margin:10px 0}
+.count{font-size:.85rem;color:var(--mute);text-align:right}.count.good{color:var(--ok);font-weight:bold}
+.check{list-style:none;padding:0;margin:0}
+.check li{padding:5px 0;border-bottom:1px dotted var(--line)}
+.check .st{display:inline-block;width:1.6em;font-weight:bold;color:var(--mute)}
+.check .done .st{color:var(--ok)}
+button{font:inherit;background:var(--acc);color:#fff;border:0;border-radius:10px;padding:12px 26px;cursor:pointer;font-weight:bold}
+button:hover{opacity:.9}
+@media(max-width:560px){.grid{grid-template-columns:1fr}.head.b{margin-top:6px}}
+</style></head><body><main>
+<p class="sub">Homework · B1 · Culture Shock</p>
+<h1>THEN vs NOW: My personal culture shock</h1>
+<p>Your mission: create a mini <b>Then vs Now</b> guide about yourself. Think about how your habits, feelings and attitude towards new experiences have changed over time. Write in full sentences where you can – there’s no need to copy the beginnings, just complete them.</p>
+
+<form id="hw" action="https://formspree.io/f/xrpqplzr" method="POST" enctype="multipart/form-data">
+<section><h2>Your name</h2><input type="text" name="name" value="Полина Шалиевская" aria-label="Name"></section>
+
+<section><h2>Part 1. The evolution table</h2>
+<p>Complete the table with your own ideas: school, university, friendships, languages, travelling, hobbies or everyday life.</p>
+<div class="note"><b>Grammar reminder.</b> I <i>used to</i> be nervous about speaking English. · I <i>didn’t use to</i> enjoy unfamiliar situations. · <i>Did</i> you <i>use to</i> feel homesick when you were away from home?<br><b>used to + infinitive</b> = past habits or states that are no longer true.</div>
+<div class="grid"><div class="head">THEN: I used to…</div><div class="head b">NOW: I…</div>
+<div class="cell"><label>feel nervous when …</label><input type="text" name="then1"></div><div class="cell"><label>feel more positive about …</label><input type="text" name="now1"></div>
+<div class="cell"><label>think … was dull</label><input type="text" name="then2"></div><div class="cell"><label>find … enjoyable</label><input type="text" name="now2"></div>
+<div class="cell"><label>get anxious about …</label><input type="text" name="then3"></div><div class="cell"><label>feel optimistic about …</label><input type="text" name="now3"></div>
+<div class="cell"><label>prefer …</label><input type="text" name="then4"></div><div class="cell"><label>now enjoy …</label><input type="text" name="now4"></div>
+<div class="cell"><label>think … was strange</label><input type="text" name="then5"></div><div class="cell"><label>find it quite ordinary now …</label><input type="text" name="now5"></div>
+<div class="cell"><label>your own idea …</label><input type="text" name="then6"></div><div class="cell"><label>your own idea …</label><input type="text" name="now6"></div>
+<div class="cell"><label>your own idea …</label><input type="text" name="then7"></div><div class="cell"><label>your own idea …</label><input type="text" name="now7"></div>
+</div></section>
+
+<section><h2>Part 2. The PLUS &amp; MINUS analysis</h2>
+<p>Imagine you’re preparing to move to another country to study. Create your own table of potential advantages and disadvantages.</p>
+<div class="grid"><div class="head">PLUS (+)</div><div class="head b">MINUS (−)</div>
+<div class="fixed">Meeting extraordinary people</div><div class="fixed">Feeling homesick</div>
+<div class="fixed">Discovering a lively city</div><div class="fixed">An unfamiliar and stressful routine</div>
+<div class="fixed">Having enjoyable experiences</div><div class="fixed">Feeling anxious or nervous</div>
+<input type="text" name="plus4" placeholder="+ your idea"><input type="text" name="minus4" placeholder="− your idea">
+<input type="text" name="plus5" placeholder="+ your idea"><input type="text" name="minus5" placeholder="− your idea">
+<input type="text" name="plus6" placeholder="+ your idea"><input type="text" name="minus6" placeholder="− your idea">
+<input type="text" name="plus7" placeholder="+ your idea (optional)"><input type="text" name="minus7" placeholder="− your idea (optional)">
+</div>
+<p><b>Your challenge:</b> include at least 6 vocabulary words from our lesson. Words you use anywhere on this page light up below.</p>
+<div class="chips" id="chips"></div>
+<p class="q">1. Which three advantages would be the most important for you?</p><textarea name="q1"></textarea>
+<p class="q">2. Which disadvantages would you find hardest to deal with?</p><textarea name="q2"></textarea>
+<p class="q">3. What things would you use to do to make yourself feel more comfortable?</p><textarea name="q3"></textarea>
+<p class="q">4. What wouldn’t you use to worry about anymore?</p><textarea name="q4"></textarea>
+</section>
+
+<section><h2>Part 3. Make it creative!</h2>
+<p>Choose <b>ONE</b> format.</p>
+<div class="tabs">
+<label><input type="radio" name="format" value="A" checked>A. Mini magazine article</label>
+<label><input type="radio" name="format" value="B">B. Social media carousel</label>
+<label><input type="radio" name="format" value="C">C. Voice message from future self</label></div>
+
+<div class="opt show" id="optA"><p><b>The person I used to be vs the person I am becoming</b><br>Write 150–180 words. Tell the story of how your attitude towards new experiences has changed.</p>
+<textarea name="article" id="article" style="min-height:230px"></textarea><div class="count" id="wc">0 words</div></div>
+
+<div class="opt" id="optB"><p>Create 5 slides.</p>
+<div class="slide"><b>Slide 1: Then vs Now</b><textarea name="s1"></textarea></div>
+<div class="slide"><b>Slide 2: Things I used to find stressful</b><textarea name="s2"></textarea></div>
+<div class="slide"><b>Slide 3: Things I didn’t use to enjoy</b><textarea name="s3"></textarea></div>
+<div class="slide"><b>Slide 4: Things that make my life more positive now</b><textarea name="s4"></textarea></div>
+<div class="slide"><b>Slide 5: Advice I’d give my younger self</b><textarea name="s5"></textarea></div></div>
+
+<div class="opt" id="optC"><p>Imagine you’re recording a voice message after <b>one year of studying abroad</b>. Tell your past self what you used to worry about, what turned out to be enjoyable, and what you eventually got used to. <b>Length: 2–3 minutes.</b></p>
+<p class="q">Attach your recording</p><input type="file" name="upload" accept="audio/*,video/*">
+<p class="q">…or paste a link (Telegram / Drive)</p><input type="text" name="voice_link">
+<p class="q">Optional: write a few notes or the script</p><textarea name="voice_notes"></textarea></div>
+</section>
+
+<section><h2>Your language checklist</h2>
+<p>Before submitting, check that you’ve included:</p>
+<ul class="check" id="cl">
+<li data-k="used"><span class="st">○</span>At least 5 examples of <i>used to / didn’t use to</i> — <b id="cUsed">0</b>/5 found</li>
+<li data-k="vocab"><span class="st">○</span>At least 10 words from our Culture Shock vocabulary — <b id="cVocab">0</b>/10 found</li>
+<li><span class="st">☐</span><label><input type="checkbox" name="chk_posneg"> At least 3 positive and 3 negative descriptions</label></li>
+<li><span class="st">☐</span><label><input type="checkbox" name="chk_change"> At least 2 examples of how my feelings or habits have changed</label></li>
+</ul>
+<p class="sub">The automatic counts are a guide only – they find the exact words and phrases below, so check your own text too.</p>
+<p class="q">Bonus: one thing I still find stressful or strange, even though I’ve become more confident about other things</p>
+<textarea name="bonus"></textarea>
+<input type="hidden" name="auto_used_to_count" id="hUsed"><input type="hidden" name="auto_vocab_words" id="hVocab">
+</section>
+
+<p style="text-align:center"><button type="submit">Send homework ✉</button></p>
+<p class="sub" style="text-align:center" id="saved"></p>
+</form>
+
+<script>
+var V=["culture shock","homesick","unfamiliar","extraordinary","lively","enjoyable","anxious","nervous","stressful","routine","optimistic","positive","dull","ordinary","strange","get used to","adapt","miss","settle in","overwhelming","comfortable","homesickness","confident","challenge","local","customs","tradition","abroad","embarrassed","awkward","fascinating","exciting","lonely","worry"];
+var f=document.getElementById("hw"),chips=document.getElementById("chips");
+V.forEach(function(w){var s=document.createElement("span");s.className="chip";s.textContent=w;s.dataset.w=w;chips.appendChild(s)});
+function txt(){return Array.prototype.map.call(f.querySelectorAll("input[type=text]:not([name=name]):not([name=voice_link]),textarea"),function(e){return e.value}).join(" \n ").toLowerCase().replace(/[’‘]/g,"'")}
+function upd(){var t=txt(),n=0,found=[];
+chips.querySelectorAll(".chip").forEach(function(c){var on=t.indexOf(c.dataset.w)>-1;c.classList.toggle("on",on);if(on){n++;found.push(c.dataset.w)}});
+var u=(t.match(/\b(used to|use to)\b/g)||[]).length;
+document.getElementById("cUsed").textContent=u;document.getElementById("cVocab").textContent=n;
+mark("used",u>=5);mark("vocab",n>=10);
+document.getElementById("hUsed").value=u;document.getElementById("hVocab").value=found.join(", ");
+var a=document.getElementById("article").value.trim(),w=a?a.split(/\s+/).length:0,c=document.getElementById("wc");
+c.textContent=w+" words (aim: 150–180)";c.className="count"+(w>=150&&w<=180?" good":"");
+try{var d={};Array.prototype.forEach.call(f.querySelectorAll("input[type=text],textarea"),function(e){d[e.name]=e.value});localStorage.setItem("thenvsnow_polina",JSON.stringify(d));document.getElementById("saved").textContent="Draft saved on this device"}catch(e){}}
+function mark(k,ok){var li=document.querySelector('[data-k="'+k+'"]');li.classList.toggle("done",ok);li.querySelector(".st").textContent=ok?"✓":"○"}
+try{var d=JSON.parse(localStorage.getItem("thenvsnow_polina")||"{}");Object.keys(d).forEach(function(k){var e=f.elements[k];if(e&&e.type!=="file"&&e.type!=="hidden"&&d[k])e.value=d[k]})}catch(e){}
+f.addEventListener("input",upd);
+f.querySelectorAll("[name=format]").forEach(function(r){r.addEventListener("change",function(){["A","B","C"].forEach(function(x){document.getElementById("opt"+x).classList.toggle("show",r.value===x)})})});
+upd();
+</script></main></body></html>
